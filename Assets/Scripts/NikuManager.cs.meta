@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: deee4947e3a2fe54686b7c61ddca4348
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - namaNiku: {instanceID: 0}
+  - niku1Prefab: {instanceID: 0}
+  - niku2Prefab: {instanceID: 0}
+  - niku3Prefab: {instanceID: 0}
+  - niku4Prefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

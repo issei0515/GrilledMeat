@@ -1,0 +1,17 @@
+fileFormatVersion: 2
+guid: 566982e708576a24ca3cf5969910e9d9
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - niku: {instanceID: 0}
+  - MeatMidle: {fileID: 7197622039226557449, guid: 1cae1783d6f374549905d9c75ab075db, type: 3}
+  - MeatUp: {fileID: 1918804355527522852, guid: 5394fdac650faf1458710ae502ed1244, type: 3}
+  - MeatDown: {fileID: 5462639020716284961, guid: 42ea61160e9df614b89479bbbf4053f4, type: 3}
+  - MeatLeft: {fileID: 7766777828731141104, guid: fa06e48d666715b4dad9af8995a25d62, type: 3}
+  - MeatRight: {fileID: 6087633107243088798, guid: 3205e302ca78a58498fe8b64f5407f57, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
